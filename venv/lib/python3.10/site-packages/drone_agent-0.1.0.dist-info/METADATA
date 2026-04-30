@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: drone_agent
+Version: 0.1.0
+Summary: 基于大模型的无人机控制智能体
+Requires-Python: >=3.10

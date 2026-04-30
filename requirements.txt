@@ -1,0 +1,5 @@
+mavsdk==3.15.3
+langgraph==0.2.56
+langchain-core==0.3.24
+langchain-openai>=0.1.0
+nest_asyncio
