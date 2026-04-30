@@ -1,0 +1,17 @@
+# Python 虚拟环境
+venv/
+env/
+.venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PX4 自动生成文件
+build/
+build_gazebo/
+build_sitl/
+logs/
+tmp/
+*.autosave
